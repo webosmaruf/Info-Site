@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- nav -->
+  <nav class="navbar navbar-expand-lg bg-info">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-light" href="#"><img src="img/ttc.png" width="35" alt="">T.T.C</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav m-auto">
+          <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="faq.html">Faq</a>
+          </li>
+        </ul>
+      </div>
+      <nav class="navbar bg-info">
+        <div class="container-fluid">
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </nav>
+    </div>
+  </nav>
+  <h1 class="text-center p-4">Contact Us</h1>
+
+  <!-- about contact -->
+
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-2 g-4 m-3">
+      <div class="col">
+        <form onsubmit="validdateCheckbox()">
+          <div class="mb-3">
+            <label class="form-label">Your Name</label>
+            <input type="text" class="form-control" id="user_name"><br>
+
+            <label class="form-label">Your cell Number</label>
+            <input type="cell" class="form-control" id="user_cell"><br>
+
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control" id="user_email" aria-describedby="emailHelp">
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+          </div><br>
+          <label>Example Textarea</label><br>
+          <textarea class="form-control" id="user-area"></textarea>
+          <div class="mb-3 form-check mt-3">
+            <input type="checkbox" class="form-check-input" id="agree">
+            <label class="form-check-label" for="exampleCheck1">I agree to the term</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+        <script>
+          function validdateCheckbox() {
+            var a = document.getElementById('user_name').value.trim();
+            var b = document.getElementById('user_cell').value.trim();
+            var c = document.getElementById('user_email').value.trim();
+            var d = document.getElementById('user-area').value.trim();
+            var e = document.getElementById('agree');
+
+            if (a == "" || b == "" || c == "" || d == "" || !e.checked) {
+              window.alert('invalid input');
+            } else {
+              window.alert('Success input');
+            }
+          }
+        </script>
+
+      </div>
+      <div class="col">
+          <img src="img/ContactUs.jpg" class=" h-100" width="100%" alt="...">
+      </div>
+
+    </div>
+  </div>
+
+<div class="mt-5">
+  
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24264.445093997827!2d88.57586347920656!3d24.38169800764432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fbef2a74af990d%3A0x58f4884b87732342!2sTTC%20Rajshahi!5e1!3m2!1sen!2sbd!4v1752489714722!5m2!1sen!2sbd"
+      width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+    <!-- footer  -->
+    <footer>
+      <div class="container d-flex justify-content-between">
+        <span>All Right Reversed &copy; Raj T.T.C</span>
+        <div>
+          <img src="fb.svg" width="25" height="25" class="p-1" alt="">
+          <img src="fb.svg" width="25" height="25" class="p-1" alt="">
+          <img src="fb.svg" width="25" height="25" class="p-1" alt="">
+          <img src="fb.svg" width="25" height="25" class="p-1" alt="">
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
